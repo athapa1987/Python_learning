@@ -3,9 +3,10 @@ I have trying to put learning notes in more refined way. In previous repository 
 ## String_Operation file:
 It have codes and techniques to manipulate string and formatting in general.
 * lower () upper () tittle ()
-* * slicing, indexing
+* slicing, indexing
 * rjust () center ()
 * f( 'text' {variable name}, ' text' ),
 * RegEX - re.split re.finall, re.search, re.sub
-* replace (), find()
-* strip, removesuffix, prefix
+* replace (), find(), count (), startswith (), endswith()
+* strip, removesuffix, prefix, split (), join ()
+* isdigit I), isalpha ()
