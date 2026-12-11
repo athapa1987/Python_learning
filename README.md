@@ -22,3 +22,7 @@ List and tuples are sequenced collection of different objects. List are expresse
 
 ## Sets
 * Deduplication (typecasting from a list) and set operations (`intersection`, `union`, `difference`, `issubset`, and `issuperset`) are covered.
+
+## Condition_and_Branching
+ombining comparison operators, operands, and logical operators with `if`, `elif`, and `else` blocks lets you check different conditions as required.
+
