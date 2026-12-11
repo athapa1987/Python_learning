@@ -1,6 +1,6 @@
 # Python_learning
 I have trying to put learning notes in more refined way. In previous repository I did not understood or misunderstood the things. Therefore I am trying to review make good notes.  
-## String_Operation file:
+## String_Operation:
 It have codes and techniques to manipulate string and formatting in general.
 * lower () upper () tittle ()
 * slicing, indexing
@@ -15,4 +15,9 @@ It have codes and techniques to manipulate string and formatting in general.
 List and tuples are sequenced collection of different objects. List are expressed in square brackets while tuples are expressed with parenthesis. List are mutable and tuples are not, 
 * list can be modify using remove, extend, append, del, insert, sort
 * tuple and list item can be accessed using index and also from nested tuples and lists.
+## Dictionaries:
+* creating dictionaries, adding keys and values.
+* Dictionaries are written {'key': value} and each key and value group are separated by commas. 
+* Lookup by exact key, not position: Dictionaries do not use numeric positions like lists (`[0]`). Using a tuple like `[(0, 1)]` only works if `(0, 1)` was actually stored as a key; otherwise it raises a `KeyError`.
+
   
