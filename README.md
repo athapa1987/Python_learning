@@ -20,4 +20,5 @@ List and tuples are sequenced collection of different objects. List are expresse
 * Dictionaries are written {'key': value} and each key and value group are separated by commas. 
 * Lookup by exact key, not position: Dictionaries do not use numeric positions like lists (`[0]`). Using a tuple like `[(0, 1)]` only works if `(0, 1)` was actually stored as a key; otherwise it raises a `KeyError`.
 
-  
+## Sets
+* Deduplication (typecasting from a list) and set operations (`intersection`, `union`, `difference`, `issubset`, and `issuperset`) are covered.
