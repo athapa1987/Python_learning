@@ -26,3 +26,6 @@ List and tuples are sequenced collection of different objects. List are expresse
 ## Condition_and_Branching
 Combining comparison operators, operands, and logical operators with `if`, `elif`, and `else` blocks lets you check different conditions as required.
 
+## Loops
+loops can be used to repeat the executions. Mainly there are 2 loops `for` and `while`. `for` loop is useful if we now the how many times we need repetition and `while` loops are useful when we don't know how many times iteration going to be. Also, `while` loop iterate until the mentioned condition are not met. To control the flow of operation `continue` can be used to skip iteration and `break` to terminate the loop. 
+
