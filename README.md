@@ -1,31 +1,38 @@
 # Python_learning
-I have trying to put learning notes in more refined way. In previous repository I did not understood or misunderstood the things. Therefore I am trying to review make good notes.  
-## String_Operation:
-It have codes and techniques to manipulate string and formatting in general.
-* `.lower ()` `.upper ()` `.tittle ()`
-* slicing, indexing
-* `rjust ()` `center ()`
-* f( ‘text’ {variable name}, ‘ text’ ),
-* RegEX - `re.split` `re.finall`, `re.search`, `re.sub`
-* `replace ()`, `find()`, `count ()`, `startswith ()`, `endswith()`
-* `strip`, `removesuffix`, `prefix`, `split ()`, `join ()`
-* `isdigit ()`, `isalpha ()`
 
-## List_and_tuples:
-List and tuples are sequenced collection of different objects. List are expressed in square brackets while tuples are expressed with parenthesis. List are mutable and tuples are not, 
-* list can be modify using remove, extend, append, del, insert, sort
-* tuple and list item can be accessed using index and also from nested tuples and lists.
-## Dictionaries:
-* creating dictionaries, adding keys and values.
-* Dictionaries are written {'key': value} and each key and value group are separated by commas. 
-* Lookup by exact key, not position: Dictionaries do not use numeric positions like lists (`[0]`). Using a tuple like `[(0, 1)]` only works if `(0, 1)` was actually stored as a key; otherwise it raises a `KeyError`.
+I am organizing my Python learning notes in a cleaner, more structured way. Earlier, I misunderstood a few concepts, so I am reviewing them from scratch and writing clear notes I can revisit later.
+
+## String Operations
+Techniques and methods for manipulating strings and formatting text:
+- `.lower()`, `.upper()`, `.title()`
+- Indexing and slicing
+- `.rjust()`, `.center()`
+- f-strings: `f"text {variable_name} text"`
+- Regex (`re`): `re.split()`, `re.findall()`, `re.search()`, `re.sub()`
+- `.replace()`, `.find()`, `.count()`, `.startswith()`, `.endswith()`
+- `.strip()`, `.removeprefix()`, `.removesuffix()`, `.split()`, `.join()`
+- `.isdigit()`, `.isalpha()`
+
+## Lists and Tuples
+Ordered collections that can hold different data types. Lists use square brackets (`[...]`) and are mutable; tuples use parentheses (`(...)`) and are immutable.
+- Lists can be modified using `.append()`, `.extend()`, `.insert()`, `.remove()`, `del`, and `.sort()`.
+- Elements in lists and tuples can be accessed by index, including inside nested lists and tuples.
+
+## Dictionaries
+Key-value mappings written as `{'key': value}` with comma-separated pairs.
+- Creating dictionaries, adding/updating keys and values, and reading values.
+- Lookup uses an exact key (such as `d['key']` or `d[(0, 1)]` if `(0, 1)` is a stored key), not positional list indexing—missing keys raise a `KeyError`.
 
 ## Sets
-* Deduplication (typecasting from a list) and set operations (`intersection`, `union`, `difference`, `issubset`, and `issuperset`) are covered.
+Unordered collections of unique elements.
+- Deduplicating items by converting a list with `set(...)`.
+- Set operations: `.union()`, `.intersection()`, `.difference()`, `.issubset()`, and `.issuperset()`.
 
-## Condition_and_Branching
-Combining comparison operators, operands, and logical operators with `if`, `elif`, and `else` blocks lets you check different conditions as required.
+## Condition and Branching
+Using comparison operators, logical operators, and `if` / `elif` / `else` blocks to run code based on conditions.
 
 ## Loops
-loops can be used to repeat the executions. Mainly there are 2 loops `for` and `while`. `for` loop is useful if we now the how many times we need repetition and `while` loops are useful when we don't know how many times iteration going to be. Also, `while` loop iterate until the mentioned condition are not met. To control the flow of operation `continue` can be used to skip iteration and `break` to terminate the loop. 
-
+Used to repeat blocks of code:
+- `for` loops work well when iterating over a sequence or a known number of steps.
+- `while` loops work well when repetition depends on a condition changing or stopping.
+- `continue` skips the rest of the current iteration, while `break` exits the loop early.
